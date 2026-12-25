@@ -1,4 +1,4 @@
-# Chat with your PDF
+﻿# Chat with your PDF
 
 Upload a PDF and ask questions about it. Answers are grounded in the document and cite page numbers.
 
@@ -15,4 +15,3 @@ Python, LangChain, OpenAI (embeddings + chat), FAISS, Streamlit
 2. Each chunk is converted to an embedding and stored in a FAISS vector index.
 3. A question is matched to the most similar chunks.
 4. The LLM answers using only those chunks.
-
